@@ -22,3 +22,4 @@ def selection_sort(arr):
     return arr
 arr=[30,2,25,10]
 print(selection_sort(arr))  
+
