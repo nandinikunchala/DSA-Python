@@ -22,3 +22,17 @@ def selection_sort(arr):
     return arr
 arr=[30,2,25,10]
 print(selection_sort(arr))  
+
+#Insertion sort
+def insertion_sort(arr):
+    for i in range(1,len(arr)):
+            key=arr[i]
+            j=i-1
+            while j>=0 and arr[j]>key:
+                arr[j+1]=arr[j]
+                j-=1
+            arr[j+1]=key
+    return arr
+arr=[5,3,4,2,1]
+print(insertion_sort(arr))
+
