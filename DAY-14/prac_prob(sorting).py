@@ -54,6 +54,5 @@ def quick_sort(arr):
         else:
             right.append(x)
     return quick_sort(left)+middle+quick_sort(right)
-arr=[7,3,9,1,6]
+arr=[7,3,9,1,6,2]
 print(quick_sort(arr))
-
