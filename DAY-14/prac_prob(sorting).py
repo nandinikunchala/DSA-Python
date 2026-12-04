@@ -1,3 +1,18 @@
+#Linear search
+def linear_search(arr,key):
+    n=len(arr)
+    for i in range(n):
+        if arr[i]==key:
+            return i
+    return -1
+arr=[2,4,6,9]
+key=4
+result=linear_search(arr,key)
+if result!=-1:
+    print("Element found at index:",result)
+else:
+    print("Element not found")
+
 #Bubble sort
 def bubble_sort(arr):
     n=len(arr)
@@ -6,9 +21,8 @@ def bubble_sort(arr):
             if arr[j]>arr[j+1]:
                 arr[j],arr[j+1]=arr[j+1],arr[j]
     return arr
-arr=[3,5,4,9,2,10]
-result=bubble_sort(arr)
-print(result)
+arr=[9,5,1,8,2,6,4]
+print(bubble_sort(arr))
 
 #Selection sort
 def selection_sort(arr):
@@ -20,19 +34,26 @@ def selection_sort(arr):
                 min_idx=j
         arr[i],arr[min_idx]=arr[min_idx],arr[i]
     return arr
-arr=[30,2,25,10]
-print(selection_sort(arr))  
+arr=[4,8,6,2,9,1]
+print(selection_sort(arr))
 
-#Insertion sort
-def insertion_sort(arr):
-    for i in range(1,len(arr)):
-            key=arr[i]
-            j=i-1
-            while j>=0 and arr[j]>key:
-                arr[j+1]=arr[j]
-                j-=1
-            arr[j+1]=key
-    return arr
-arr=[5,3,4,2,1]
-print(insertion_sort(arr))
+#Quick sort
+def quick_sort(arr):
+    n=len(arr)
+    if n<=1:
+        return arr
+    pivot=arr[n//2]
+    left=[]
+    middle=[]
+    right=[]
+    for x in arr:
+        if x<pivot:
+            left.append(x)
+        elif x==pivot:
+            middle.append(x)
+        else:
+            right.append(x)
+    return quick_sort(left)+middle+quick_sort(right)
+arr=[7,3,9,1,6]
+print(quick_sort(arr))
 
