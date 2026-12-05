@@ -56,3 +56,23 @@ def quick_sort(arr):
     return quick_sort(left)+middle+quick_sort(right)
 arr=[7,3,9,1,6,2]
 print(quick_sort(arr))
+
+#Binary search
+def binary_search(arr,key):
+    low,high=0,len(arr)-1
+    while low<=high:
+        mid=(low+high)//2
+        if arr[mid]==key:
+            return mid
+        elif arr[mid]<key:
+            low=mid+1
+        else:
+            high=mid-1
+    return -1
+arr=[10,20,30,40,50,60,70]
+key=60
+result=binary_search(arr,key)
+if result!=-1:
+    print("Element found at index:",result)
+else:
+    print("Element not found")
