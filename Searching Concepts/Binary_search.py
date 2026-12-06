@@ -33,7 +33,9 @@
 
 #code:
 def binary_search(arr,key):
-    low,high=0,len(arr)-1
+    n=len(arr)
+    low=0
+    high=n-1
     while low<=high:
         mid=(low+high)//2
         if arr[mid]==key:
@@ -43,10 +45,6 @@ def binary_search(arr,key):
         else:
             high=mid-1
     return -1
-arr=[10,20,30,40,50,60,70]
-key=60
-result=binary_search(arr,key)
-if result!=-1:
-    print("Element found at index:",result)
-else:
-    print("Element not found")
+arr=[2,3,5,6,7,8]
+key=6
+print(binary_search(arr,key))
