@@ -88,3 +88,4 @@ def quick_sort(arr):
     return quick_sort(left)+middle+quick_sort(right)
 arr=[2,6,1,7,3]
 print(quick_sort(arr))
+
