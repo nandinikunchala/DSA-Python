@@ -49,3 +49,4 @@ def selection_sort(arr):
     return arr
 arr=[64,25,12,22,11,90]
 print(selection_sort(arr))
+
