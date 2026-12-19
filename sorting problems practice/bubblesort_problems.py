@@ -62,3 +62,14 @@ def bubble_sort(arr):
     return arr
 arr=[75,15,60,5,45,30]
 print(bubble_sort(arr))
+
+#
+def bubble_sort(arr):
+    n=len(arr)
+    for i in range(n):
+        for j in range(0,n-i-1):
+            if arr[j]>arr[j+1]:
+                arr[j],arr[j+1]=arr[j+1],arr[j]
+    return arr
+arr=[35,29,45,13]
+print(bubble_sort(arr))
