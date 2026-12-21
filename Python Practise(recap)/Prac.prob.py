@@ -1,72 +1,27 @@
-# 1. Find the length of a string without using len().
-n="Nandini"
-count=0
-for x in n:
-    count+=1
-print(count)
-# 2. Reverse a string without using slicing or reversed().
-n="Nandini"
-rev=""
-for i in n:
-    rev=i+rev
-print(rev)
-# 3. Check whether a string is a palindrome.
-a="afifa"
-if a==a[::-1]:
-    print("Palindrome")
+# 1.Swap two numbers.
+a=2
+b=3
+a,b=b,a
+print(a,b)
+
+#2.Calculate the area of a circle.
+r=float(input("enter radius:"))
+pi=3.14
+area=pi*r*r
+print(area)
+
+#3.calculate simple intrest
+P=float(input("Enter money="))
+R=float(input("Enter rate of intrest="))
+T=float(input("Enter time="))
+SI=(P*R*T)/100
+print(SI)
+
+#4.Check wheather a number is divisible by both 5 and 11.
+n=3
+if n%5==0 and n%11==0:
+    print("Number is divisible by both 5 and 11")
 else:
-    print("Not a palindrome")
-# 4. Count the vowels in a string.
-n="Nandini"
-count=0
-for x in n.lower():
-    if x in "aeiou":
-        count+=1
-print(count)
-# 5. Count the uppercase and lowercase letters in a string.
-a="Nandini"
-upper=0
-lower=0
-for x in a:
-    if x.isupper():
-        upper+=1
-    elif x.islower():
-        lower+=1
-print("Uppercase letters:",upper)
-print("Lowercase letters:",lower)        
-# 6. Count the occurrences of a given character in a string.
-m="nandu"
-count=0
-char="n"
-for x in m:
-    if x==char:
-        count+=1
-print(count)
-# 7. Convert a string to uppercase without using upper().
-n="nandini"
-result=""
-for x in n:
-    if 'a'<=x<='z':
-        result+=chr(ord(x)-32)
-    else:
-        result+=x
-print(result)
-# 8. Remove all spaces from a string.
-n="N a n dini"
-print(n.replace(" ",""))
-# 9. Count the digits in a string.
-n="Nandini2185"
-count=0
-for x in n:
-    if x.isdigit():
-        count+=1
-print(count)
-# 10. Swap the first and last characters of a string.
-n="Nandini"
-n=n[-1]+n[1:-1]+n[0]
-print(n)
-# 11. Print the characters at even indices of a string.
-l="Nandini"
-for i in range(len(l)):
-    if i%2==0:
-        print(l[i])
+    print("Not divisible by both 5 and 11")
+
+#5.
