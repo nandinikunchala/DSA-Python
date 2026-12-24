@@ -23,3 +23,27 @@ if n%5==0 and n%11==0:
     print("Number is divisible by both 5 and 11")
 else:
     print("Not divisible by both 5 and 11")
+
+#5.Check whether a number is even or odd.
+n=int(input("Enter number:"))
+if n%2==0:
+    print(n,"is even")
+else:
+    print(n,"Not even")
+
+#6.Check whether a number is positive,negative, or zero.
+n=int(input("Enter a number"))
+if n>0:
+    print("Positive")
+elif n<0:
+    print("Negative")
+else:
+    print("Zero")
+
+#7.Find the largest of three numbers.
+n=[10,20,30]
+max=n[0]
+for x in n:
+    if x>max:
+        max=x
+print("Largest number is",max)
