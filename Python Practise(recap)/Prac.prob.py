@@ -47,3 +47,12 @@ for x in n:
     if x>max:
         max=x
 print("Largest number is",max)
+
+#8.Check wheather a year is leap year.
+year = int(input("Enter a year: "))
+if year % 400 == 0:
+    print("Leap Year")
+elif year % 4 == 0 and year % 100 != 0:
+    print("Leap Year")
+else:
+    print("Not a Leap Year")
